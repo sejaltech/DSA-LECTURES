@@ -1,0 +1,100 @@
+Linear Search
+
+
+worst search o (n)
+best search O (1)
+Average search O n (n + 1 / 2)
+
+
+1. Linear search 
+
+It just checks each item one by one until it finds the thing you want.
+No shortcuts. No smart tricks. Just simple checking. It used for array 
+
+
+2. Suitable Data strucutre
+
+Linear search can be applied to :
+
+array (1D, 2D)
+linked lists 
+lists (unorder or sorted)
+
+
+3. Algorithm linear search
+
+Step 1: Start
+Step 2: Input array A and key
+Step 3: Set i = 0
+Step 4: Repeat while i < n
+        If A[i] == key
+            Print "Element found at position i"
+            Stop
+        i = i + 1
+Step 5: Print "Element not found"
+Step 6: Stop
+
+
+4. Time complexity analysis 
+
+1. Best case 
+Elements found at first position 
+
+comparisons = 1
+O (1)
+
+2. Worst case
+    elemts found at last position OR not found
+comporisons = n 
+O (n)
+
+3. Average case 
+    elemnt found somewhee in the middle 
+  comparisons = (n + 1) / 2
+     O(n)
+
+
+5.  Space complexity
+    No extra memory use only loop variable
+O (1) (constant space)
+
+
+
+Time complexity:-
+
+The  complexity measures the amount of time and algorithm takes to execute as a function of the input size (n).
+
+Space complexity:-
+
+Space complexity refers to the amount of memory required by an algorithm during execution
+
+
+
+6. Asymptotic Analysis 
+
+Asymptotic Analysis Studies the behaviour of algorithms when it precise because very large
+Instead of exact time, we analyse growth rate of the algorithm
+If uses a symptom such as
+Big O
+Omega
+Theta
+
+
+8. Omega Notation (Ω)
+
+Omega notation represents the lower bound of an algorithm.
+It describes the minimum time required for execution.
+
+Example:
+Best Case Complexity
+O(1)
+
+9. Theta Notation (Θ)
+Theta notation represents the tight bound.
+It gives both upper and lower bounds.
+
+Example:
+
+for i = 1 to n
+    print()
+    

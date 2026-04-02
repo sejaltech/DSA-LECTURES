@@ -1,0 +1,27 @@
+Comparison with Other Complexities
+
+Complexity	Notation	Description	Example Algorithm
+Constant	O(1)	Running time is constant regardless of input size.	Accessing an array element by index
+Logarithmic	O(log N)	Running time grows very slowly as input size increases (problem size is halved at each step).	Binary Search (on a sorted array)
+Linear	O(N)	Running time increases linearly with the input size.	Linear Search
+Linearithmic	O(N log N)	Running time is a product of linear and logarithmic factors.	Merge Sort
+
+
+
+
+
+
+
+
+🔷 Lower Bound vs Upper Bound (Comparison)
+Feature	Lower Bound	Upper Bound
+Condition	≥ key	> key
+Purpose	First position ≥ key	First position > key
+Equal values	Included	Skipped
+Use case	First occurrence	Position after last occurrence
+🔷 Example Comparison
+Array: {1, 2, 4, 4, 4, 5}, key = 4
+
+Function	Output	Explanation
+Lower Bound	2	First 4
+Upper Bound	5	Position after last 4
